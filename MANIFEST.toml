@@ -1,0 +1,25 @@
+uuid = "83729d1c-c9bd-4e89-bea9-8d0fd6dba2f9"
+name = "Local Server Rate Control"
+authors = ["Bob Swift"]
+description = "Set the rate control delay to use for a local server."
+api = ['3.0']
+license = "GPL-2.0-or-later"
+license_url = "https://www.gnu.org/licenses/gpl-2.0.html"
+long_description = """
+This plugin allows the user to set the rate control delay to use for a local server. This will
+override the default of a 1 second delay used for the MusicBrainz servers. The delay between
+requests is set in milliseconds (between 0 and 5000) in an options page under the Plugins section.
+This override will not be applied to the MusicBrainz servers.
+"""
+categories = ["other"]
+homepage = "https://picard-plugins-user-guides.readthedocs.io/en/latest/local_server_rate_control/user_guide.html"
+report_bugs_to = "https://github.com/rdswift/picard-plugin-local-server-rate-control/issues"
+
+[name_i18n]
+fr = "Contrôle du débit sur le serveur local"
+
+[description_i18n]
+fr = "Définissez le délai de contrôle du débit à utiliser pour un serveur local."
+
+[long_description_i18n]
+fr = "Ce plugin permet à l'utilisateur de définir le délai de contrôle du débit à utiliser pour un serveur local. Ce paramètre remplace le délai par défaut d'une seconde utilisé pour les serveurs MusicBrainz. Le délai entre les requêtes est défini en millisecondes (entre 0 et 5 000) dans une page d'options, sous la section « Plugins ». Ce paramètre ne s'appliquera pas aux serveurs MusicBrainz."
