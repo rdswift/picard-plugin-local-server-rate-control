@@ -1,6 +1,7 @@
 "manifest.description" = "Définissez le délai de contrôle du débit à utiliser pour un serveur local."
 "manifest.long_description" = "Ce plugin permet à l'utilisateur de définir le délai de contrôle du débit à utiliser pour un serveur local. Ce paramètre remplace le délai par défaut d'une seconde utilisé pour les serveurs MusicBrainz. Le délai entre les requêtes est défini en millisecondes (entre 0 et 5 000) dans une page d'options, sous la section « Plugins ». Ce paramètre ne s'appliquera pas aux serveurs MusicBrainz."
 "manifest.name" = "Contrôle du débit sur le serveur local"
+"manifest.translator" = "Traduit à l'aide de DeepL"
 "qt.LocalServerRateControlOptionsPage.page.title" = "Contrôle du débit sur le serveur local"
 "qt.LocalServerRateControlOptionsPage.page.text" = "Sélectionnez le délai de régulation du débit à appliquer entre les requêtes envoyées à un serveur local, compris entre 0 et 5 000 millisecondes. Ce paramètre remplacera le délai par défaut d'une seconde utilisé pour les serveurs MusicBrainz. Cette modification ne s'appliquera pas aux serveurs MusicBrainz."
 "qt.LocalServerRateControlOptionsPage.option.delay" = "Délai de régulation de débit :"
